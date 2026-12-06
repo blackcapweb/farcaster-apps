@@ -8,7 +8,7 @@ The page is live at:
 
 https://farcaster-apps.vercel.app
 
-https://blackcapeth.github.io/farcaster-apps/
+https://blackcapweb.github.io/farcaster-apps/
 
 Each card opens the matching Farcaster mini app:
 
@@ -31,7 +31,7 @@ World Cup 2026 is a predictions app for the 2026 World Cup.
 The site is a single static `index.html` file. Clone the repository and open that file in a browser:
 
 ```
-git clone https://github.com/blackcapeth/farcaster-apps.git
+git clone https://github.com/blackcapweb/farcaster-apps.git
 cd farcaster-apps
 ```
 
